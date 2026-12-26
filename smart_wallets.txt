@@ -1,0 +1,6 @@
+# Paste profitable Solana wallet addresses below (one public address per line).
+# Lines starting with # are ignored.
+# READ-ONLY: public wallet addresses only — NEVER put private keys or seed phrases here!
+#
+# Example:
+# 7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU
